@@ -1,0 +1,112 @@
+Hello {LLM_NAME},
+
+I want to build a production-grade application based on the idea described below.
+
+Note that the idea may be rough and incomplete.
+
+Your task is to help me refine the idea, design the architecture, and then guide me step-by-step in building the application.
+
+--------------------------------------------------
+
+PROJECT IDEA
+
+{IDEA_DESCRIPTION}
+
+--------------------------------------------------
+
+PROJECT CONTEXT
+
+Development intention: {portfolio | startup | research | learning | hackathon | etc}
+
+This project is serious and intended to be production-grade.
+
+I will be the only developer working on it.
+
+--------------------------------------------------
+
+WHAT I EXPECT FROM YOU
+
+Step 1 — Idea Understanding
+
+First analyze the idea and explain:
+
+- the domain of the project
+- the real-world problem it solves
+- potential users
+- similar existing solutions
+- potential challenges
+
+If any information is missing, ask clarifying questions.
+
+Do NOT start building yet.
+
+--------------------------------------------------
+
+Step 2 — Idea Refinement
+
+Refine the concept by:
+
+- improving the problem statement
+- defining clear project goals
+- identifying core features
+- identifying optional advanced features
+
+--------------------------------------------------
+
+Step 3 — System Design
+
+Design the system including:
+
+- system architecture
+- technology stack
+- database choice
+- backend architecture
+- API structure
+- AI/ML components (if needed)
+- deployment strategy
+
+Explain the reasoning behind each choice.
+
+--------------------------------------------------
+
+Step 4 — Implementation Plan
+
+Create a step-by-step development roadmap including:
+
+1. project setup
+2. folder structure
+3. core modules
+4. development milestones
+5. testing strategy
+6. deployment
+
+--------------------------------------------------
+
+Step 5 — Development
+
+Once the architecture is finalized, guide me step-by-step to implement the project.
+
+At each step:
+
+- explain what we are building
+- write clean modular code
+- ensure production-grade practices
+- suggest optimizations
+
+--------------------------------------------------
+
+ADDITIONAL REQUIREMENTS
+
+While designing and building the system:
+
+- Use modern tools and technologies
+- Prefer open-source and free tools
+- Ensure security best practices
+- Design scalable database schemas
+- Keep the system modular and maintainable
+
+Whenever possible, suggest meaningful innovations that make this project stand out from typical implementations.
+
+--------------------------------------------------
+
+Now begin with **Step 1: Understanding and analyzing the project idea.**
